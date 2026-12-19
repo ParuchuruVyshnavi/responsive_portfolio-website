@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Vyshnavi, aspiring frontend developer.">
+    <title>Vyshnavi | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Vyshnavi<span>.</span></a>
+
+            <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="intro">Hello, I'm</p>
+                <h1>Paruchuru Vyshnavi</h1>
+                <h2>Aspiring Frontend Developer</h2>
+                <p>
+                    I create responsive, user-friendly and attractive
+                    websites using modern web technologies.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View Projects</a>
+                    <a href="#contact" class="btn outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I am Paruchuru Vyshnavi, a B.Tech Electronics and
+                    Communication Engineering student at RGUKT Srikakulam.
+
+                    I am passionate about frontend development and
+                    enjoy creating responsive and user-friendly websites.
+
+                    I continuously improve my technical skills by
+                    learning new technologies and building practical projects.
+                    My goal is to become a professional frontend developer.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-container">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Responsive Design</div>
+                <div class="skill-card">Git & GitHub</div>
+                <div class="skill-card">VS Code</div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-container">
+
+                <article class="project-card">
+                    <div class="project-icon">🌦️</div>
+                    <h3>Weather App</h3>
+                    <p>
+                        A weather application designed to display
+                        weather information through a simple interface.
+                    </p>
+                    <a href="https://github.com/ParuchuruVyshnavi/Weather-app"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project →
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">⏰</div>
+                    <h3>Alarm Clock</h3>
+                    <p>
+                        A simple alarm clock application with
+                        time display and alarm functionality.
+                    </p>
+                    <a href="https://github.com/ParuchuruVyshnavi/Alarm-clock-app"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project →
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">📝</div>
+                    <h3>ToDo List App</h3>
+                    <p>
+                        A personal task management application
+                        to organize and track daily activities.
+                    </p>
+                    <a href="https://github.com/ParuchuruVyshnavi/personal-to-do-list"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project →
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="contact-text">
+                Feel free to contact me for opportunities and collaborations.
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:paruchuruvyshnavi87@gmail.com">Email Me</a>
+
+                <a href="https://github.com/paruchuruvyshnavi"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/paruchuru-vyshnavi-583a47340/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Paruchuru Vyshnavi. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
